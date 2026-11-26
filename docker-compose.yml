@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    image: langgraph-rag-assistant:latest
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma-data:/app/data
+
+volumes:
+  chroma-data:

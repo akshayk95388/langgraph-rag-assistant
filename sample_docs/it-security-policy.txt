@@ -1,0 +1,22 @@
+Harborview Supply Co. IT Security Policy
+
+Passwords
+Passwords must be at least 14 characters long. Use the company password manager for every
+work account. Never reuse a work password on a personal service.
+
+Multi-factor authentication
+Multi-factor authentication is required for email, the finance portal, source control and
+the VPN. Use the authenticator app; SMS codes are only allowed as a backup method.
+
+Devices
+Company laptops must use full-disk encryption and lock automatically after 5 minutes of
+inactivity. Report a lost or stolen device to the IT help desk within one hour by emailing
+the security team or calling the help desk line.
+
+Software
+Only install software from the approved catalogue. Requests for new software go through the
+IT help desk and are usually reviewed within three business days.
+
+Data handling
+Customer data must stay in approved systems. Do not copy customer records to personal
+devices, personal cloud storage or AI tools that are not on the approved list.
